@@ -9,7 +9,7 @@ import { AuthService } from '../../../services/auth';
   imports: [CommonModule, RouterModule],
   template: `
     <nav class="navbar">
-      <a routerLink="/" class="brand">AdsoApp</a>
+      <a routerLink="/" class="brand">La Parveria</a>
       
       <div class="menu">
         <ng-container *ngIf="!(authService.currentUser$ | async)">
